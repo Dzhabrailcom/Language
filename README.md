@@ -14,6 +14,13 @@ Voice recordings, one folder per deck:
 
 Every file is named after the text it says. Voice: Kokoro `af_heart`.
 
+## Russian/audio
+
+The same layout as `English/audio`, for the Russian side of each deck: the first
+translation of a word, the translated examples and the translated story sentences.
+
+Every file is named after the text it says. Voice: Silero v5 `xenia`.
+
 ## app
 
 `app/learn.json` tells the Learn app which version is current:
