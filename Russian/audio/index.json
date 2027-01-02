@@ -2,22 +2,22 @@
  "language": "ru",
  "packs": {
   "bsl-1-100": {
-   "bytes": 14623343,
-   "files": 738,
-   "manifestBytes": 181155,
-   "revision": 2
+   "bytes": 14807702,
+   "files": 749,
+   "manifestBytes": 183536,
+   "revision": 3
   },
   "bsl-1001-1100": {
-   "bytes": 16014175,
-   "files": 820,
-   "manifestBytes": 204244,
-   "revision": 2
+   "bytes": 16031437,
+   "files": 821,
+   "manifestBytes": 204449,
+   "revision": 3
   },
   "bsl-101-200": {
-   "bytes": 15204653,
-   "files": 750,
-   "manifestBytes": 192789,
-   "revision": 2
+   "bytes": 15238207,
+   "files": 752,
+   "manifestBytes": 193179,
+   "revision": 3
   },
   "bsl-1101-1200": {
    "bytes": 14552092,
@@ -32,16 +32,16 @@
    "revision": 2
   },
   "bsl-1301-1400": {
-   "bytes": 15979306,
-   "files": 772,
-   "manifestBytes": 203882,
-   "revision": 2
+   "bytes": 16051190,
+   "files": 776,
+   "manifestBytes": 204816,
+   "revision": 3
   },
   "bsl-1401-1500": {
-   "bytes": 15408509,
-   "files": 795,
-   "manifestBytes": 195517,
-   "revision": 2
+   "bytes": 15428649,
+   "files": 796,
+   "manifestBytes": 195741,
+   "revision": 3
   },
   "bsl-1501-1600": {
    "bytes": 15128309,
@@ -50,40 +50,40 @@
    "revision": 2
   },
   "bsl-1601-1700": {
-   "bytes": 15129161,
-   "files": 770,
-   "manifestBytes": 192880,
-   "revision": 2
+   "bytes": 15146793,
+   "files": 771,
+   "manifestBytes": 193103,
+   "revision": 3
   },
   "bsl-1701-1754": {
-   "bytes": 11513909,
-   "files": 493,
-   "manifestBytes": 149872,
-   "revision": 2
+   "bytes": 11676138,
+   "files": 502,
+   "manifestBytes": 151957,
+   "revision": 3
   },
   "bsl-201-300": {
-   "bytes": 14950773,
-   "files": 707,
-   "manifestBytes": 187049,
-   "revision": 2
+   "bytes": 15910528,
+   "files": 761,
+   "manifestBytes": 199160,
+   "revision": 3
   },
   "bsl-301-400": {
-   "bytes": 15583870,
-   "files": 757,
-   "manifestBytes": 194077,
-   "revision": 2
+   "bytes": 15693712,
+   "files": 764,
+   "manifestBytes": 195358,
+   "revision": 3
   },
   "bsl-401-500": {
-   "bytes": 15161301,
-   "files": 798,
-   "manifestBytes": 192795,
-   "revision": 2
+   "bytes": 15180957,
+   "files": 799,
+   "manifestBytes": 193060,
+   "revision": 3
   },
   "bsl-501-600": {
-   "bytes": 15077030,
-   "files": 783,
-   "manifestBytes": 190566,
-   "revision": 2
+   "bytes": 15094424,
+   "files": 784,
+   "manifestBytes": 190797,
+   "revision": 3
   },
   "bsl-601-700": {
    "bytes": 15028526,
@@ -98,10 +98,10 @@
    "revision": 2
   },
   "bsl-801-900": {
-   "bytes": 15505242,
-   "files": 798,
-   "manifestBytes": 192573,
-   "revision": 2
+   "bytes": 15521709,
+   "files": 799,
+   "manifestBytes": 192762,
+   "revision": 3
   },
   "bsl-901-1000": {
    "bytes": 15466933,
@@ -110,28 +110,28 @@
    "revision": 2
   },
   "nawl-1-100": {
-   "bytes": 13426528,
-   "files": 769,
-   "manifestBytes": 161080,
-   "revision": 2
+   "bytes": 13660489,
+   "files": 785,
+   "manifestBytes": 163862,
+   "revision": 3
   },
   "nawl-101-200": {
-   "bytes": 13727546,
-   "files": 778,
-   "manifestBytes": 165951,
-   "revision": 2
+   "bytes": 13828089,
+   "files": 785,
+   "manifestBytes": 167092,
+   "revision": 3
   },
   "nawl-201-300": {
-   "bytes": 14289030,
-   "files": 758,
-   "manifestBytes": 171599,
-   "revision": 2
+   "bytes": 14303645,
+   "files": 759,
+   "manifestBytes": 171780,
+   "revision": 3
   },
   "nawl-301-400": {
-   "bytes": 14464188,
-   "files": 761,
-   "manifestBytes": 175541,
-   "revision": 2
+   "bytes": 14564084,
+   "files": 768,
+   "manifestBytes": 176718,
+   "revision": 3
   },
   "nawl-401-500": {
    "bytes": 13955894,
@@ -146,28 +146,28 @@
    "revision": 2
   },
   "nawl-601-700": {
-   "bytes": 14962492,
-   "files": 777,
-   "manifestBytes": 181235,
-   "revision": 2
+   "bytes": 14977301,
+   "files": 778,
+   "manifestBytes": 181386,
+   "revision": 3
   },
   "nawl-701-800": {
-   "bytes": 14823463,
-   "files": 777,
-   "manifestBytes": 182547,
-   "revision": 2
+   "bytes": 14838039,
+   "files": 778,
+   "manifestBytes": 182706,
+   "revision": 3
   },
   "nawl-801-900": {
-   "bytes": 14261619,
-   "files": 751,
-   "manifestBytes": 172843,
-   "revision": 2
+   "bytes": 14284672,
+   "files": 752,
+   "manifestBytes": 173168,
+   "revision": 3
   },
   "nawl-901-963": {
-   "bytes": 12290384,
-   "files": 531,
-   "manifestBytes": 151657,
-   "revision": 2
+   "bytes": 12337763,
+   "files": 534,
+   "manifestBytes": 152252,
+   "revision": 3
   },
   "ngsl-1-100": {
    "bytes": 5172582,
@@ -224,10 +224,10 @@
    "revision": 1
   },
   "ngsl-1701-1800": {
-   "bytes": 13347249,
-   "files": 812,
-   "manifestBytes": 159871,
-   "revision": 1
+   "bytes": 13358141,
+   "files": 813,
+   "manifestBytes": 159986,
+   "revision": 2
   },
   "ngsl-1801-1900": {
    "bytes": 13341781,
@@ -272,10 +272,10 @@
    "revision": 1
   },
   "ngsl-2401-2500": {
-   "bytes": 13217444,
-   "files": 877,
-   "manifestBytes": 156569,
-   "revision": 1
+   "bytes": 13232810,
+   "files": 878,
+   "manifestBytes": 156766,
+   "revision": 2
   },
   "ngsl-2501-2600": {
    "bytes": 13346526,
@@ -314,10 +314,10 @@
    "revision": 2
   },
   "ngsl-601-700": {
-   "bytes": 8241059,
-   "files": 675,
-   "manifestBytes": 85153,
-   "revision": 2
+   "bytes": 8255309,
+   "files": 676,
+   "manifestBytes": 85308,
+   "revision": 3
   },
   "ngsl-701-800": {
    "bytes": 8496334,
@@ -344,28 +344,28 @@
    "revision": 2
   },
   "oxford-a2": {
-   "bytes": 70123263,
-   "files": 5703,
-   "manifestBytes": 729585,
-   "revision": 2
+   "bytes": 70163399,
+   "files": 5706,
+   "manifestBytes": 730014,
+   "revision": 3
   },
   "oxford-b1": {
-   "bytes": 72483785,
-   "files": 5279,
-   "manifestBytes": 801954,
-   "revision": 2
+   "bytes": 72500427,
+   "files": 5280,
+   "manifestBytes": 802145,
+   "revision": 3
   },
   "oxford-b2": {
-   "bytes": 130280180,
-   "files": 8871,
-   "manifestBytes": 1501137,
-   "revision": 2
+   "bytes": 130325169,
+   "files": 8874,
+   "manifestBytes": 1501694,
+   "revision": 3
   },
   "oxford-c1": {
-   "bytes": 122933159,
-   "files": 7198,
-   "manifestBytes": 1541386,
-   "revision": 2
+   "bytes": 125968454,
+   "files": 8232,
+   "manifestBytes": 1466544,
+   "revision": 3
   },
   "tsl-1-100": {
    "bytes": 14535424,
@@ -380,10 +380,10 @@
    "revision": 2
   },
   "tsl-101-200": {
-   "bytes": 14682158,
-   "files": 756,
-   "manifestBytes": 179003,
-   "revision": 2
+   "bytes": 14720987,
+   "files": 758,
+   "manifestBytes": 179559,
+   "revision": 3
   },
   "tsl-1101-1200": {
    "bytes": 15172810,
@@ -398,22 +398,22 @@
    "revision": 2
   },
   "tsl-201-300": {
-   "bytes": 13890986,
-   "files": 729,
-   "manifestBytes": 166521,
-   "revision": 2
+   "bytes": 14009912,
+   "files": 737,
+   "manifestBytes": 167957,
+   "revision": 3
   },
   "tsl-301-400": {
-   "bytes": 13992825,
-   "files": 738,
-   "manifestBytes": 170116,
-   "revision": 2
+   "bytes": 14043443,
+   "files": 741,
+   "manifestBytes": 170777,
+   "revision": 3
   },
   "tsl-401-500": {
-   "bytes": 14240436,
-   "files": 795,
-   "manifestBytes": 178125,
-   "revision": 2
+   "bytes": 14420585,
+   "files": 806,
+   "manifestBytes": 180338,
+   "revision": 3
   },
   "tsl-501-600": {
    "bytes": 14003567,
@@ -440,10 +440,10 @@
    "revision": 2
   },
   "tsl-901-1000": {
-   "bytes": 15377592,
-   "files": 783,
-   "manifestBytes": 190930,
-   "revision": 2
+   "bytes": 15542864,
+   "files": 793,
+   "manifestBytes": 192914,
+   "revision": 3
   }
  },
  "version": 1,
